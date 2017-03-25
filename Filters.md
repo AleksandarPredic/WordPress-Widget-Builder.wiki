@@ -52,3 +52,7 @@ add_filter( 'predic_defined_widgets_array', 'add_widget_via_filter' );
 ```
 
 ## 2. predic_widget_fields_php_classes filter
+
+This filter is used to add your own custom field to supported fields in widget builder. That way you can extend widget builder and use custom fields to build widget admin forms.
+
+For more details see [this link](https://github.com/AleksandarPredic/WordPress-Widget-Builder/wiki/Add-custom-admin-form-field#example-for-adding-filter-for-custom_textarea-custom-field)
