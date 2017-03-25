@@ -1,4 +1,5 @@
 ## Docs
+1. [Home](Home)
 1. [Description](Description)
 2. [Features](Features)
 3. [Installation](Installation)
