@@ -1,5 +1,9 @@
 # Widget Builder documentation.
 
+Hello! The Widget builder Wiki is where we place our developer focused documentation.
+
+See the links on the right side of the page or below to navigate around!
+
 ## Table of contents
 1. [Description](Description)
 2. [Features](Features)
