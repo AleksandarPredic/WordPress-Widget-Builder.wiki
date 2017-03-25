@@ -28,7 +28,8 @@ $config = array(
 	 * 
 	 * @var string|array String if function name is passed, if using class method than it will be array (required)
 	 */
-	'callback' => 'your-function-name',
+	'callback' => 'your-function-name', // Using function
+        //'callback' => array( new Your_Class(), 'your-function-name' ), // Using method
 
 	/**
 	 * Widget Options
