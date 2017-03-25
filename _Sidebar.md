@@ -1,4 +1,4 @@
-## Table of contents
+## Docs
 1. [Description](Description)
 2. [Features](Features)
 3. [Installation](Installation)
