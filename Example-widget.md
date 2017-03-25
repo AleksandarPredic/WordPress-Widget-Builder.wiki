@@ -8,5 +8,6 @@ Please see [OOP example](../examples/oop-example.php)
 
 ## Admin form
 
-Our example widget will automatically create fully functional admin form that looks like this
+Our example widget will automatically create fully functional admin form that looks like this:
 
+![Example widget admin form](../examples/example-widget-admin.jpg)
