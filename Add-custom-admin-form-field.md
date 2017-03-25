@@ -11,7 +11,7 @@ You can create your own custom admin form field and extend widget builder.
 
    Again, the easiest way is to checkout our example [custom form field class](https://github.com/AleksandarPredic/WordPress-Widget-Builder/blob/master/predic-widget/examples/custom-admin-form-field.php)
 
-    Example for adding filter for custom_textarea custom field:
+#### Example for adding filter for custom_textarea custom field:
 
 ```php
 /**
