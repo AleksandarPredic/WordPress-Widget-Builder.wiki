@@ -1,5 +1,3 @@
-# Features
-
 * The Widget Bulder is fully-based on the [WordPress Widget API](https://codex.wordpress.org/Widgets_API).
 * Widget admin is automatically created from [configuration array](Usage).
 * Frontend rendering function receive two additional params: $form_fields and $widget_id. 
