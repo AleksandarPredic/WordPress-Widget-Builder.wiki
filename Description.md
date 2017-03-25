@@ -1,5 +1,3 @@
-# Description
-
 The **WordPress Widget Builder** serves as a framework to quickly build your WordPress widgets.
 
 You can make configuration array of desired widget name, description, fields... and the framework will create widget admin part for you. Leaving you to worry only about widget frontend output. 
