@@ -1,5 +1,3 @@
-# Fields reference
-
 ## Important - array key is required
 
 When defining form_fields array, **each value must have defined key** that will be used for widget name and id. Also you will be able to retrieve admin configuration values on frontend via the same key.
