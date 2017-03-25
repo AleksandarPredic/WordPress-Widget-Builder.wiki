@@ -1,5 +1,3 @@
-# 3. Installation
-
 ## Install as plugin
 
 * Download and install as any other plugin. 
