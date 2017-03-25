@@ -6,6 +6,6 @@ In addition the framework will pass two additional parameters to your function o
 
 Minimum required WordPress version is 4.0.0
 
-Example of automatically built admin widget form
+**Example of automatically built admin widget form**
 
 ![Example widget admin form](https://raw.githubusercontent.com/AleksandarPredic/WordPress-Widget-Builder/master/predic-widget/examples/example-widget-admin.jpg)
