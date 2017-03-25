@@ -8,10 +8,11 @@ See the links on the right side of the page or below to navigate around!
 1. [Description](Description)
 2. [Features](Features)
 3. [Installation](Installation)
-4. [Field reference](Fields-reference)
-5. [Usage](Usage)
-6. [Filters](Filters)
-7. [Add custom admin form field](Add-custom-admin-form-field)
+4. [Usage](Usage)
+5. [Field reference](Fields-reference)
+6. [Example widget](Example-widget)
+7. [Filters](Filters)
+8. [Add custom admin form field](Add-custom-admin-form-field)
 
 ## Developers
 
