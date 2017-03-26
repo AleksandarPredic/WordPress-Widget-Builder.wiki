@@ -104,4 +104,6 @@ Write code that will output widget frontend via provided callback in configurati
 
 ```'callback' => 'your-function-name',```
 
-## 5. Have fun :)
+## 5. Checkout our examples to get you started faster
+
+Please see [our examples](https://github.com/AleksandarPredic/WordPress-Widget-Builder/blob/master/predic-widget/examples/).
