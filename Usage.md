@@ -102,7 +102,11 @@ if ( function_exists( 'predic_widget' ) ) {
 
 Write code that will output widget frontend via provided callback in configuration array.
 
-```'callback' => 'your-function-name',```
+```'callback' => 'your-function-name'```
+
+Or if using a class method
+
+```'callback' => array( new Your_Class(), 'your-function-name' )```
 
 ## 5. Checkout our examples to get you started faster
 
