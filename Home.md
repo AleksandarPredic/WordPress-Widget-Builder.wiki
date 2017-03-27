@@ -1,4 +1,4 @@
-# Widget Builder framework documentation
+# Widget builder framework documentation
 
 Hello! The Widget builder Wiki is where we place our developer focused documentation.
 
