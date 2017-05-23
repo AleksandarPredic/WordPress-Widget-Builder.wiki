@@ -18,7 +18,7 @@ define( 'PREDIC_WIDGET_ROOT_PATH', get_template_directory() . '/predic-widget');
 3. Include files in your functions.php.
 
 ```php
-include get_template_directory() . '/predic-widget';
+include get_template_directory() . '/predic-widget/predic-widget.php';
 ```
 
 4. If moving predic-widget folder to another location, please provide different path and url for previous two steps.
