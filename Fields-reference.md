@@ -2,7 +2,7 @@
 
 When defining form_fields array, **each value must have defined key** that will be used for widget name and id. Also you will be able to retrieve admin configuration values on frontend via the same key.
 
-## Input type: text, email, password, search, tel, url, button
+## Input type: text, password, search, tel, button
 
 ```php
 'text_field_name' => array(
