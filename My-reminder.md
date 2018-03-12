@@ -18,7 +18,11 @@ kada se plugin obriše i dalje ostaju unosi u bazi, na dva mesta u wp_options:
 
 Ovo bi bilo super da se obriše iz baze pri brisanju plugina. Nisam sigurna da li je ovo required na wp.org ali se smatra dobrom praksom. Ima dokumentacije u Plugin Handbooku https://developer.wordpress.org/plugins/the-basics/uninstall-methods/
 
-### 3. Dokumentacija
+### 3. Using the_widget() funkciju
+
+Trenutno klasa Predic_Widget_Factory extends WP_Widget registruje svaki widget kao istu klasu. Tako da nije moguce napraviti instancu widget-a izvan admin dela wp-a. Videti da li moze da se ova funkcija koristi https://codex.wordpress.org/Function_Reference/the_widget i modifikovati sve da bi moglo
+
+### 4. Dokumentacija
 
 Ja volim puno dokumentacije i komentara, i dopada mi se što ima svega toga koliko hoćeš. Međutim, mislim da bi mogao pojačati primere za renderovanje outputa. Kako bi, recimo, izgledala kompletna example_widget() funkcija sa html outputom za postojeće example fieldove. Mislim, nije nemoguće zaključiti gde šta ide ali je mnogo lakše imati sve spremno za copy/paste pa odatle editovati prema potrebi.
 
