@@ -10,6 +10,7 @@
     * [Select](Fields-reference#select)
     * [Color](Fields-reference#color-picker)
     * [Image](Fields-reference#image)
+    * [IconPicker](Fields-reference#iconpicker)
 7. [Example widget](Example-widget)
 8. [Filters](Filters)
 9. [Add custom admin form field](Add-custom-admin-form-field)
