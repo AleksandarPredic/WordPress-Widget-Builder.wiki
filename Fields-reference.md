@@ -73,18 +73,39 @@ When defining form_fields array, **each value must have defined key** that will 
 )
 ```
 
-## Image
+## Image, file uploader
 
 ```php
 /**
  * Uploader field accept both attachment id or url as param. Also in the field user can enter external url
  * and field will automatically use url or generate attachment url if attachment id provided.
  * 
- * NOTICE: Default value can not be attachment id, only url
+ * NOTICE: Default value can not be attachment id, only url.
+ * 
+ * This field can also be used for files upload, but file preview may not be displayed properly
  */
 'uploader_field_name' => array(
 	'type' => 'uploader_image', // Required
 	'label' => esc_html__( 'Label name:', 'textdomain' ), // Optional
 	'default' => 'https://example.com/image.jpg' // Optional // accept url only
+)
+```
+
+## IconPicker
+
+```php
+/**
+ * FontAwesome iconpicker field
+ *
+ * Iconpicker type can be used to insert your own icons.
+ * You need to add styles to widgets admin screen, than use filter "predic_widget_fa_iconpicker_icons_array" to add your icons.
+ * Last step is to use the "holder" argument to define your icon html element. This is default value "<i class="fa %s" aria-hidden="true"></i>",
+ * please note that %s stands for your icon class name that will be inserted automatically
+ */
+'fa_iconpicker_field_name' => array(
+	'type' => 'fa-iconpicker', // Required
+	'label' => esc_html__( 'Iconpicker FontAwesome', 'textdomain' ), // Optional
+	'default' => 'fa-address-book-o', // Optional
+	'holder' => '' // Optional
 )
 ```
