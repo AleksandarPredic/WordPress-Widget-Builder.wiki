@@ -37,6 +37,9 @@ Ja volim puno dokumentacije i komentara, i dopada mi se što ima svega toga koli
 * Napraviti ako je moguce da svaka klasa za field ima i kakva je sanatizacija za update funkciju u factory klasi
 * Dodaj readme.txt kao sto zahteva wp.org unutar plugin-a
 
+### 5. Languages - Make plugin translation ready
+
+Create .pot file
 
 ## Maybe Bugs
 
