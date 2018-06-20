@@ -106,6 +106,11 @@ When defining form_fields array, **each value must have defined key** that will 
 	'type' => 'fa-iconpicker', // Required
 	'label' => esc_html__( 'Iconpicker FontAwesome', 'textdomain' ), // Optional
 	'default' => 'fa-address-book-o', // Optional
-	'holder' => '' // Optional, default value is <i class="fa %s" aria-hidden="true"></i>
+	'holder' => '', // Optional, default value is <i class="fa %s" aria-hidden="true"></i>
+        'icons' => array (
+		'fa-500px',
+		'fa-address-book',
+		'fa-address-book-o',
+	) // Optional to use only selected icons
 )
 ```
