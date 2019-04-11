@@ -61,6 +61,8 @@ Trenutno imamo vise textdomain-a u upotrebi, ostaviti samo predic_widget.
 - textdomain
 - pbtheme
 
+u klasi \src\themes\framed\library\inc\widgets_framework\vendor\predic-widget\class\class-predic-widget-factory.php na liniji 328 , nedostaje textdomain. 
+
 #### Customizer ne radi color field
 
 Ne radi refreash conteent kada se menja boja u customizer-u: Ovo moze da resi selectiveRefreash za widget
