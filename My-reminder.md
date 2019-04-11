@@ -55,6 +55,11 @@ Jedno resenje je koje sam sada implementirao je da za select moze da se prosledi
 
 Drugo resenje je da prepisem nacin na koji radi sve i da se svi form fields tek tada generisu, tj tada da se kreira array form_fields iz neke funkcije
 
+#### Ispraviti textdomain 
+Trenutno imamo vise textdomain-a u upotrebi, ostaviti samo predic_widget.
+- predic_widget
+- textdomain
+- pbtheme
 
 #### Customizer ne radi color field
 
